@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110" width="420" height="110">
+  <title>Go gopher peeking over the table</title>
+  <g transform="translate(0 110) scale(1.2) translate(0 -90)">
+  <!-- ears -->
+  <circle cx="58" cy="30" r="12" fill="#5DC9E2" stroke="#007D9C" stroke-width="2"/>
+  <circle cx="142" cy="30" r="12" fill="#5DC9E2" stroke="#007D9C" stroke-width="2"/>
+  <circle cx="58" cy="30" r="6" fill="#3BB4D0"/>
+  <circle cx="142" cy="30" r="6" fill="#3BB4D0"/>
+  <!-- head -->
+  <ellipse cx="100" cy="78" rx="56" ry="58" fill="#5DC9E2" stroke="#007D9C" stroke-width="2"/>
+  <!-- eyes -->
+  <circle cx="77" cy="52" r="17" fill="#fff" stroke="#007D9C" stroke-width="2"/>
+  <circle cx="123" cy="52" r="17" fill="#fff" stroke="#007D9C" stroke-width="2"/>
+  <circle cx="80" cy="59" r="6.5" fill="#1d2433"/>
+  <circle cx="126" cy="59" r="6.5" fill="#1d2433"/>
+  <circle cx="82" cy="57" r="2" fill="#fff"/>
+  <circle cx="128" cy="57" r="2" fill="#fff"/>
+  <!-- muzzle, nose and teeth -->
+  <ellipse cx="100" cy="79" rx="15" ry="9" fill="#F6D2A2" stroke="#C9A47A" stroke-width="1.5"/>
+  <ellipse cx="100" cy="74" rx="7" ry="4.5" fill="#3a2a2a"/>
+  <rect x="95.5" y="83" width="9" height="7" rx="1.5" fill="#fff" stroke="#C9A47A" stroke-width="1"/>
+  <line x1="100" y1="83" x2="100" y2="90" stroke="#C9A47A" stroke-width="1"/>
+  <!-- hands gripping the edge -->
+  <g fill="#F6D2A2" stroke="#C9A47A" stroke-width="1.5">
+    <rect x="50" y="80" width="26" height="14" rx="7"/>
+    <rect x="124" y="80" width="26" height="14" rx="7"/>
+  </g>
+  <g stroke="#C9A47A" stroke-width="1.5" stroke-linecap="round">
+    <line x1="59" y1="82" x2="59" y2="90"/>
+    <line x1="67" y1="82" x2="67" y2="90"/>
+    <line x1="133" y1="82" x2="133" y2="90"/>
+    <line x1="141" y1="82" x2="141" y2="90"/>
+  </g>
+  </g>
+  <!-- caption -->
+  <text x="220" y="102" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#00ADD8">My Go libraries</text>
+</svg>

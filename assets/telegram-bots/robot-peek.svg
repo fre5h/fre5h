@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 110" width="490" height="110">
+  <title>Robot peeking over the table</title>
+  <g transform="translate(0 110) scale(1.2) translate(0 -90)">
+  <!-- antenna -->
+  <line x1="100" y1="12" x2="100" y2="30" stroke="#1C7DB0" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="100" cy="10" r="6" fill="#FFC83D" stroke="#1C7DB0" stroke-width="2"/>
+  <!-- side bolts -->
+  <rect x="40" y="52" width="14" height="24" rx="4" fill="#1C7DB0"/>
+  <rect x="146" y="52" width="14" height="24" rx="4" fill="#1C7DB0"/>
+  <!-- head -->
+  <rect x="50" y="28" width="100" height="80" rx="22" fill="#2AABEE" stroke="#1C7DB0" stroke-width="2"/>
+  <!-- face screen -->
+  <rect x="62" y="40" width="76" height="40" rx="14" fill="#E9F6FD" stroke="#1C7DB0" stroke-width="1.5"/>
+  <!-- eyes -->
+  <ellipse cx="84" cy="58" rx="7" ry="9" fill="#14334A"/>
+  <ellipse cx="116" cy="58" rx="7" ry="9" fill="#14334A"/>
+  <circle cx="86" cy="55" r="2.2" fill="#fff"/>
+  <circle cx="118" cy="55" r="2.2" fill="#fff"/>
+  <!-- smile -->
+  <path d="M92 71 q8 6 16 0" stroke="#14334A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- hands gripping the edge -->
+  <g fill="#8FD3F7" stroke="#1C7DB0" stroke-width="1.5">
+    <rect x="54" y="80" width="26" height="14" rx="5"/>
+    <rect x="120" y="80" width="26" height="14" rx="5"/>
+  </g>
+  <g stroke="#1C7DB0" stroke-width="1.5" stroke-linecap="round">
+    <line x1="63" y1="83" x2="63" y2="90"/>
+    <line x1="71" y1="83" x2="71" y2="90"/>
+    <line x1="129" y1="83" x2="129" y2="90"/>
+    <line x1="137" y1="83" x2="137" y2="90"/>
+  </g>
+  </g>
+  <!-- caption -->
+  <text x="220" y="102" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#2AABEE">My Telegram bots</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8F97D4"/>
+      <stop offset="1" stop-color="#4F5B93"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <!-- calendar -->
+  <rect x="18" y="26" width="74" height="70" rx="11" fill="#FFFFFF"/>
+  <path d="M18 37a11 11 0 0 1 11-11h52a11 11 0 0 1 11 11v9H18z" fill="#FFB020"/>
+  <rect x="35" y="17" width="8" height="18" rx="4" fill="#2E3561"/>
+  <rect x="67" y="17" width="8" height="18" rx="4" fill="#2E3561"/>
+  <rect x="28" y="54" width="11" height="10" rx="3" fill="#C9CDEA"/>
+  <rect x="45" y="54" width="11" height="10" rx="3" fill="#4F5B93"/>
+  <rect x="28" y="72" width="11" height="10" rx="3" fill="#C9CDEA"/>
+  <!-- clock -->
+  <circle cx="86" cy="84" r="29" fill="#FFFFFF" stroke="#2E3561" stroke-width="6"/>
+  <g stroke="#C9CDEA" stroke-width="3.5" stroke-linecap="round">
+    <line x1="86" y1="62" x2="86" y2="66"/>
+    <line x1="108" y1="84" x2="104" y2="84"/>
+    <line x1="86" y1="106" x2="86" y2="102"/>
+    <line x1="64" y1="84" x2="68" y2="84"/>
+  </g>
+  <g stroke="#2E3561" stroke-width="5" stroke-linecap="round">
+    <line x1="86" y1="84" x2="86" y2="69"/>
+    <line x1="86" y1="84" x2="97" y2="91"/>
+  </g>
+  <circle cx="86" cy="84" r="4.5" fill="#FFB020"/>
+</svg>

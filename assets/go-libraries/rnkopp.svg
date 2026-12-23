@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="RNOKPP">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F74EE"/>
+      <stop offset="1" stop-color="#0A45A6"/>
+    </linearGradient>
+    <!-- Keeps a clear gap around the check mark, whatever is behind it -->
+    <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect width="512" height="512" fill="#FFF"/>
+      <path d="M238 358l58 62 88-328" fill="none" stroke="#000" stroke-width="80" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bg)"/>
+
+  <!-- Number sign: left stroke and two bars -->
+  <path d="M136 420l88-328M114 180h314M88 276h314" fill="none" stroke="#FFF" stroke-width="48" stroke-linecap="round" mask="url(#gap)"/>
+
+  <!-- Its right stroke is a check mark: the number is valid -->
+  <path d="M238 358l58 62 88-328" fill="none" stroke="#FFD500" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

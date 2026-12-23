@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110" width="420" height="110">
+  <title>PHP elephant peeking over the table</title>
+  <!-- ears -->
+  <ellipse cx="42" cy="76" rx="38" ry="44" fill="#6C78AF"/>
+  <ellipse cx="158" cy="76" rx="38" ry="44" fill="#6C78AF"/>
+  <ellipse cx="40" cy="78" rx="25" ry="30" fill="#A3AAD6"/>
+  <ellipse cx="160" cy="78" rx="25" ry="30" fill="#A3AAD6"/>
+  <!-- head -->
+  <ellipse cx="100" cy="86" rx="64" ry="66" fill="#8892BF"/>
+  <!-- eyebrows -->
+  <path d="M68 46 q11 -8 22 -1" stroke="#4F5B93" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M110 45 q11 -7 22 1" stroke="#4F5B93" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <ellipse cx="80" cy="63" rx="11" ry="13" fill="#fff"/>
+  <ellipse cx="120" cy="63" rx="11" ry="13" fill="#fff"/>
+  <circle cx="82" cy="68" r="6" fill="#23243a"/>
+  <circle cx="122" cy="68" r="6" fill="#23243a"/>
+  <circle cx="84" cy="66" r="2" fill="#fff"/>
+  <circle cx="124" cy="66" r="2" fill="#fff"/>
+  <!-- trunk -->
+  <path d="M90 74 C89 86 88 96 99 100 C108 103 120 100 121 92 C121 87 114 86 113 91 C112 95 106 96 104 93 C102 90 110 84 110 74 Z" fill="#9CA4D0"/>
+  <path d="M90 74 C89 86 88 96 99 100 C108 103 120 100 121 92 C121 87 114 86 113 91 C112 95 106 96 104 93 C102 90 110 84 110 74" fill="none" stroke="#4F5B93" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M92 83 q7 2.5 14 0 M92 90 q6 2.5 11 0.5" stroke="#4F5B93" stroke-width="1.4" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <!-- hands gripping the edge -->
+  <g fill="#7A85B8" stroke="#4F5B93" stroke-width="1.5">
+    <rect x="44" y="100" width="28" height="14" rx="7"/>
+    <rect x="128" y="100" width="28" height="14" rx="7"/>
+  </g>
+  <g stroke="#4F5B93" stroke-width="1.5" stroke-linecap="round">
+    <line x1="54" y1="102" x2="54" y2="110"/>
+    <line x1="62" y1="102" x2="62" y2="110"/>
+    <line x1="138" y1="102" x2="138" y2="110"/>
+    <line x1="146" y1="102" x2="146" y2="110"/>
+  </g>
+  <!-- caption -->
+  <text x="210" y="102" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#7A86C2">My PHP libraries</text>
+</svg>

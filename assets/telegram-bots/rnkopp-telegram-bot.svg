@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="RNOKPP Telegram Bot">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3BB4F0"/>
+      <stop offset="1" stop-color="#1572C4"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EAF4FC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- Tax ID card, centered -->
+  <g transform="translate(12 32)">
+  <rect x="64" y="104" width="360" height="240" rx="32" fill="#0F5A9E" opacity="0.25" transform="translate(0 10)"/>
+  <rect x="64" y="104" width="360" height="240" rx="32" fill="url(#card)"/>
+
+  <!-- Flag -->
+  <rect x="96" y="140" width="64" height="22" rx="4" fill="#0057B7"/>
+  <rect x="96" y="162" width="64" height="22" rx="4" fill="#FFD500"/>
+  <rect x="96" y="158" width="64" height="8" fill="#0057B7"/>
+  <rect x="96" y="162" width="64" height="4" fill="#FFD500"/>
+
+  <!-- Text lines -->
+  <rect x="184" y="142" width="208" height="16" rx="8" fill="#1A7FD0"/>
+  <rect x="184" y="170" width="140" height="16" rx="8" fill="#A9D6F5"/>
+  <rect x="96" y="212" width="112" height="10" rx="5" fill="#C9E3F6"/>
+
+  <!-- 10 digits of the number; the last one is the check digit -->
+  <g fill="#1A7FD0">
+    <rect x="96"  y="240" width="20" height="44" rx="6"/>
+    <rect x="122" y="240" width="20" height="44" rx="6"/>
+    <rect x="148" y="240" width="20" height="44" rx="6"/>
+    <rect x="174" y="240" width="20" height="44" rx="6"/>
+    <rect x="200" y="240" width="20" height="44" rx="6"/>
+    <rect x="226" y="240" width="20" height="44" rx="6"/>
+    <rect x="252" y="240" width="20" height="44" rx="6"/>
+    <rect x="278" y="240" width="20" height="44" rx="6"/>
+    <rect x="304" y="240" width="20" height="44" rx="6"/>
+  </g>
+  <rect x="330" y="240" width="20" height="44" rx="6" fill="#FFC400"/>
+
+  </g>
+</svg>
