@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1035 110" width="1035" height="110">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 110" width="1380" height="110">
   <title>Robot peeking over the table</title>
   <g transform="translate(-44 110) scale(1.2) translate(0 -90)">
   <!-- antenna -->
@@ -31,7 +31,7 @@
   </g>
   </g>
   <!-- table top edge -->
-  <rect x="0" y="107.5" width="1035" height="2.5" fill="#2AABEE"/>
+  <rect x="0" y="108.33" width="1380" height="1.67" fill="#2AABEE"/>
   <!-- caption -->
-  <text x="162" y="102" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#2AABEE">My Telegram bots</text>
+  <text x="162" y="102" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="600" fill="#2AABEE">My Telegram bots</text>
 </svg>
