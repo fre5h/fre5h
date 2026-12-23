@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 110" width="490" height="110">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 110" width="670" height="110">
   <title>Bundle box peeking over the table</title>
-  <g transform="translate(0 110) scale(1.2) translate(0 -90)">
+  <g transform="translate(-30 110) scale(1.2) translate(0 -90)">
   <!-- open flaps -->
   <path d="M52 34 L30 18 L44 8 L66 26 Z" fill="#2B2B2B" stroke="#9A9A9A" stroke-width="2" stroke-linejoin="round"/>
   <path d="M148 34 L170 18 L156 8 L134 26 Z" fill="#2B2B2B" stroke="#9A9A9A" stroke-width="2" stroke-linejoin="round"/>
@@ -32,6 +32,8 @@
     <line x1="137" y1="83" x2="137" y2="90"/>
   </g>
   </g>
+  <!-- table top edge -->
+  <rect x="0" y="107.5" width="670" height="2.5" fill="#808080"/>
   <!-- caption -->
-  <text x="220" y="102" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#808080">My Symfony bundles</text>
+  <text x="165" y="102" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#808080">My Symfony bundles</text>
 </svg>

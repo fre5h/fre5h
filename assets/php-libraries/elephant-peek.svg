@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110" width="420" height="110">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 110" width="660" height="110">
   <title>PHP elephant peeking over the table</title>
   <!-- ears -->
   <ellipse cx="42" cy="76" rx="38" ry="44" fill="#6C78AF"/>
@@ -32,6 +32,8 @@
     <line x1="138" y1="102" x2="138" y2="110"/>
     <line x1="146" y1="102" x2="146" y2="110"/>
   </g>
+  <!-- table top edge -->
+  <rect x="0" y="107.5" width="660" height="2.5" fill="#8892BF"/>
   <!-- caption -->
   <text x="210" y="102" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#7A86C2">My PHP libraries</text>
 </svg>

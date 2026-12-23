@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110" width="420" height="110">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 110" width="620" height="110">
   <title>Go gopher peeking over the table</title>
-  <g transform="translate(0 110) scale(1.2) translate(0 -90)">
+  <g transform="translate(-48 110) scale(1.2) translate(0 -90)">
   <!-- ears -->
   <circle cx="58" cy="30" r="12" fill="#5DC9E2" stroke="#007D9C" stroke-width="2"/>
   <circle cx="142" cy="30" r="12" fill="#5DC9E2" stroke="#007D9C" stroke-width="2"/>
@@ -32,6 +32,8 @@
     <line x1="141" y1="82" x2="141" y2="90"/>
   </g>
   </g>
+  <!-- table top edge -->
+  <rect x="0" y="107.5" width="620" height="2.5" fill="#00ADD8"/>
   <!-- caption -->
-  <text x="220" y="102" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#00ADD8">My Go libraries</text>
+  <text x="154" y="102" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#00ADD8">My Go libraries</text>
 </svg>

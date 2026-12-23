@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 110" width="490" height="110">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 110" width="630" height="110">
   <title>Robot peeking over the table</title>
-  <g transform="translate(0 110) scale(1.2) translate(0 -90)">
+  <g transform="translate(-44 110) scale(1.2) translate(0 -90)">
   <!-- antenna -->
   <line x1="100" y1="12" x2="100" y2="30" stroke="#1C7DB0" stroke-width="3" stroke-linecap="round"/>
   <circle cx="100" cy="10" r="6" fill="#FFC83D" stroke="#1C7DB0" stroke-width="2"/>
@@ -30,6 +30,8 @@
     <line x1="137" y1="83" x2="137" y2="90"/>
   </g>
   </g>
+  <!-- table top edge -->
+  <rect x="0" y="107.5" width="630" height="2.5" fill="#2AABEE"/>
   <!-- caption -->
-  <text x="220" y="102" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#2AABEE">My Telegram bots</text>
+  <text x="162" y="102" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#2AABEE">My Telegram bots</text>
 </svg>
