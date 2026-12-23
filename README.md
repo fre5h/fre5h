@@ -3,7 +3,7 @@ Here is a list of some my of open source contributions, I'm currently supporting
 
 * My Telegram Bots:
 [Ukrainian-to-latin transliteration](https://t.me/transliteration_ua_bot) [(source)](https://github.com/fre5h/transliteration-telegram-bot),
-[RNOKPP](https://t.me/rnokpp_bot) [(source)](https://github.com/fre5h/rnokpp-telegram-bot), [Shelters in Ukraine (Укриття)](https://t.me/UkraineShelterStfalconBott)  
+[RNOKPP](https://t.me/rnokpp_bot) [(source)](https://github.com/fre5h/rnokpp-telegram-bot), [Shelters in Ukraine (Укриття)](https://t.me/UkraineShelterStfalconBot)  
 * My Symfony Bundles:
 [DoctrineEnumBundle](https://github.com/fre5h/DoctrineEnumBundle),
 [CentrifugoBundle](https://github.com/fre5h/CentrifugoBundle),
